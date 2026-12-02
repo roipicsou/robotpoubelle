@@ -1,0 +1,19 @@
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Fichiers compilés et cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Fichiers d'éditeur / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets et variables d'environnement éventuelles
+.env
