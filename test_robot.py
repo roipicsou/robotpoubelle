@@ -17,19 +17,19 @@ def main():
     try:
         print("Test 1 : Avancer à vitesse moyenne (150)")
         robot.set_speed(150)
-        sleep(1)
+        sleep(5)
 
         print("Test 2 : Avancer à pleine vitesse (255)")
         robot.set_speed(255)
-        sleep(1)
+        sleep(5)
 
         print("Test 3 : Reculer à vitesse moyenne (-150)")
         robot.set_speed(-150)
-        sleep(1)
+        sleep(5)
 
         print("Test 4 : Reculer à pleine vitesse (-255)")
         robot.set_speed(-255)
-        sleep(1)
+        sleep(5)
 
         print("Test 5 : Arrêt (0)")
         robot.set_speed(0)
