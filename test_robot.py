@@ -1,13 +1,13 @@
 from time import sleep
 from utils.robot import Robot
 
-PINA1 = "5"
-PINB1 = "6"
-PWM1 = "13"
+PINA1 = 5
+PINB1 = 6
+PWM1 = 13
 
-PINA2 = "14"
-PINB2 = "15"
-PWM2 = "18"
+PINA2 = 14
+PINB2 = 15
+PWM2 = 18
 
 
 def main():
