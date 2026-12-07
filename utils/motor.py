@@ -56,5 +56,5 @@ class Motor :
             self.PINA.off()
             self.PINB.off()
 
-        pourcentage =  (abs(contraine_speed) / abs(255)) * 100
+        pourcentage =  max(0.0, min(1.0, speed / 255.0))
         self.PWM.value = pourcentage
