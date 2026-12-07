@@ -49,12 +49,15 @@ class Motor :
         if(contraine_speed > 0) :
             self.PINA.on()
             self.PINB.off()
+            print("En avent")
         elif(contraine_speed < 0) :
             self.PINA.off()
             self.PINB.on()
+            print("En arriere")
         else :
             self.PINA.off()
             self.PINB.off()
+            print("Stop")
 
         pourcentage =  max(0.0, min(1.0, speed / 255.0))
         self.PWM.value = pourcentage
