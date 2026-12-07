@@ -45,7 +45,6 @@ class Motor :
             la vitesse des moteur
         """
         contraine_speed = min(max(speed, -255), 255)
-        print(contraine_speed)
 
         if(contraine_speed > 0) :
             self.PINA.on()
@@ -60,5 +59,5 @@ class Motor :
             self.PINB.off()
             print("Stop")
 
-        pourcentage =  max(0.0, min(1.0, speed / 255.0))
+        pourcentage =  max(0.0, min(1.0, abs(speed) / 255.0))
         self.PWM.value = pourcentage
