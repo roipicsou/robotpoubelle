@@ -5,8 +5,8 @@ PINA1 = 5
 PINB1 = 6
 PWM1 = 13
 
-PINA2 = 14
-PINB2 = 15
+PINA2 = 15
+PINB2 = 14
 PWM2 = 18
 
 
