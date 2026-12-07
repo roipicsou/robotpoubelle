@@ -45,6 +45,7 @@ class Motor :
             la vitesse des moteur
         """
         contraine_speed = min(max(speed, -255), 255)
+        print(contraine_speed)
 
         if(contraine_speed > 0) :
             self.PINA.on()
